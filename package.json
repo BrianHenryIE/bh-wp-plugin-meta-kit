@@ -10,7 +10,7 @@
   "author": "",
   "license": "GPL-2.0+",
   "devDependencies": {
-    "@playwright/test": "^1.58.2",
+    "@playwright/test": "^1.65.2",
     "@types/node": "^20.12.12",
     "@wordpress/e2e-test-utils-playwright": "^3.3.0",
     "@wordpress/env": "^12.2",
